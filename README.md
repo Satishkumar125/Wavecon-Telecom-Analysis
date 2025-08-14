@@ -54,7 +54,7 @@ Suggest strategies for sustainable business growth.
 🔗 𝗘𝘅𝗽𝗹𝗼𝗿𝗲 𝘁𝗵𝗲 𝗣𝗿𝗼𝗷𝗲𝗰𝘁
 
 📊 𝗟𝗶𝘃𝗲 𝗗𝗮𝘀𝗵𝗯𝗼𝗮𝗿𝗱 – https://tinyurl.com/5n6mbv3a
-💻 𝗚𝗶𝘁𝗛𝘂𝗯 𝗥𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝘆 – Access Here
+💻 Presentation Video  – https://tinyurl.com/3ka9ymd5
 
 🙏 𝗔𝗰𝗸𝗻𝗼𝘄𝗹𝗲𝗱𝗴𝗺𝗲𝗻𝘁𝘀
 
